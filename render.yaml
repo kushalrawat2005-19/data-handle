@@ -1,0 +1,30 @@
+# DATA HANDLE backend — Render deployment (v2.0.0).
+# One-click path: Render dashboard → New → Blueprint → point at this repo.
+# No account exists yet, so the production URL is PENDING until the user
+# connects Render (see docs/BACKEND_DEPLOYMENT.md § Render steps).
+# Disk note: Render free web services have an EPHEMERAL filesystem — uploaded
+# datasets, trained models and reports are lost on redeploy/restart.
+# Attach a persistent disk (paid) or accept ephemeral data for a demo.
+services:
+  - type: web
+    name: data-handle-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /ready
+    envVars:
+      - key: DATA_HANDLE_HOST
+        value: 0.0.0.0
+      - key: DATA_HANDLE_DATA_DIR
+        value: /data
+      - key: MAX_UPLOAD_MB
+        value: "50"
+      - key: RATE_LIMIT_PER_MINUTE
+        value: "60"
+      # Frontend origin (live Vercel URL, deployed 2026-12-02) + local dev.
+      - key: ALLOWED_ORIGINS
+        value: https://data-handle.vercel.app,http://localhost:5173,http://localhost:3000
+      # Optional: Firebase Admin (only when a service account exists).
+      # Leave unset until then — /auth/verify returns 501, nothing fakes it.
+      # - key: FIREBASE_SERVICE_ACCOUNT_JSON
+      #   sync: false
