@@ -1,0 +1,251 @@
+employee_id,age,department,job_role,monthly_income,years_at_company,job_satisfaction,attrition,overtime,education,gender
+E0001,22,HR,Recruiter,40820,0,1,0,No,2,Male
+E0002,25,Operations,Operations Executive,40172,3,1,0,No,2,Female
+E0003,46,Engineering,QA Engineer,99857,21,3,0,No,3,Female
+E0004,43,HR,HR Executive,67617,11,3,0,No,3,Female
+E0005,41,Operations,Team Lead,101359,13,2,1,Yes,5,Female
+E0006,32,HR,HR Executive,36989,1,2,0,No,5,Female
+E0007,37,Operations,Team Lead,40894,2,2,0,No,5,Male
+E0008,23,Engineering,Data Analyst,59435,0,2,0,Yes,2,Male
+E0009,43,HR,Recruiter,70641,12,3,0,No,2,Female
+E0010,51,HR,HR Executive,57723,10,3,0,No,5,Male
+E0011,41,HR,HR Executive,84424,16,3,0,No,4,Female
+E0012,41,Sales,Sales Executive,58873,5,4,0,No,1,Female
+E0013,26,Operations,Operations Executive,51768,0,1,0,Yes,3,Female
+E0014,34,HR,HR Executive,66020,6,1,1,No,3,Male
+E0015,53,Operations,Operations Executive,108875,21,4,0,Yes,4,Female
+E0016,26,Sales,Sales Manager,50309,2,2,0,No,3,Female
+E0017,33,HR,Recruiter,51351,9,3,0,No,2,Female
+E0018,22,Finance,Accountant,49117,0,4,0,Yes,3,Male
+E0019,37,Engineering,Data Analyst,90460,13,4,0,No,3,Male
+E0020,46,Engineering,QA Engineer,62434,3,4,0,Yes,2,Female
+E0021,23,Finance,Financial Analyst,56082,0,4,0,Yes,1,Female
+E0022,57,Operations,Team Lead,38508,1,1,0,No,2,Male
+E0023,49,HR,HR Executive,68721,13,2,0,No,2,Female
+E0024,43,Sales,Sales Manager,84120,14,4,0,Yes,4,Female
+E0025,50,Operations,Operations Executive,86964,15,4,0,No,5,Male
+E0026,48,Engineering,Software Engineer,101016,23,2,0,No,5,Male
+E0027,36,Engineering,Data Analyst,47001,5,1,0,No,2,Male
+E0028,36,Finance,Accountant,55302,2,2,0,Yes,1,Male
+E0029,48,Finance,Financial Analyst,74892,12,1,0,Yes,3,Male
+E0030,28,Finance,Accountant,54109,4,3,0,No,5,Female
+E0031,59,Operations,Team Lead,110471,22,3,0,No,4,Male
+E0032,39,Finance,Accountant,87430,15,3,0,No,4,Female
+E0033,58,HR,HR Executive,105900,19,1,0,Yes,5,Female
+E0034,58,Sales,Sales Manager,103385,22,1,0,Yes,1,Male
+E0035,58,HR,HR Executive,85713,14,4,0,No,3,Female
+E0036,24,Finance,Accountant,58670,2,1,0,No,3,Female
+E0037,38,Finance,Accountant,79833,13,1,1,Yes,2,Male
+E0038,57,Sales,Sales Manager,89186,20,3,0,No,4,Male
+E0039,36,HR,Recruiter,75375,12,4,0,No,2,Male
+E0040,38,Engineering,Software Engineer,44420,0,2,0,Yes,4,Female
+E0041,48,Sales,Sales Executive,116664,24,2,0,No,2,Male
+E0042,51,Finance,Financial Analyst,103353,25,3,0,No,3,Male
+E0043,42,Sales,Sales Manager,86780,18,3,0,Yes,1,Male
+E0044,38,Operations,Operations Executive,94274,13,3,0,No,2,Male
+E0045,26,Engineering,Data Analyst,31624,2,1,0,No,2,Male
+E0046,35,Operations,Team Lead,67611,1,1,1,Yes,1,Male
+E0047,33,Operations,Team Lead,64597,5,4,0,No,2,Male
+E0048,58,Sales,Sales Manager,99078,22,4,0,No,2,Male
+E0049,43,Operations,Operations Executive,64539,7,2,0,No,3,Female
+E0050,45,Finance,Accountant,74575,15,4,0,Yes,2,Female
+E0051,35,Engineering,Data Analyst,76666,12,1,0,No,3,Male
+E0052,46,Engineering,Software Engineer,73626,10,4,0,No,5,Female
+E0053,47,HR,HR Executive,97881,23,2,1,No,1,Female
+E0054,38,HR,HR Executive,66777,11,4,1,No,3,Female
+E0055,57,Operations,Team Lead,115360,28,2,1,Yes,1,Male
+E0056,59,Finance,Financial Analyst,73990,13,4,1,Yes,2,Male
+E0057,46,HR,HR Executive,74843,9,4,0,Yes,4,Female
+E0058,40,Sales,Sales Manager,74027,7,1,0,Yes,1,Male
+E0059,28,Sales,Sales Executive,40104,0,2,0,Yes,3,Male
+E0060,42,Engineering,Data Analyst,74399,16,3,0,Yes,2,Female
+E0061,56,Operations,Team Lead,78094,14,2,0,Yes,2,Female
+E0062,40,Sales,Sales Executive,31924,0,4,1,Yes,4,Female
+E0063,34,Engineering,Software Engineer,47103,1,1,1,Yes,1,Female
+E0064,27,Engineering,Software Engineer,21775,0,2,0,No,2,Female
+E0065,48,Finance,Financial Analyst,100091,22,2,0,No,5,Female
+E0066,56,Finance,Financial Analyst,93762,23,2,0,No,2,Male
+E0067,58,Finance,Financial Analyst,104867,18,1,0,No,2,Female
+E0068,42,Operations,Team Lead,95583,16,2,0,No,2,Male
+E0069,53,Finance,Accountant,50267,2,3,0,Yes,2,Female
+E0070,47,Operations,Operations Executive,103936,18,2,0,Yes,4,Female
+E0071,27,Engineering,Software Engineer,49908,3,4,0,No,1,Male
+E0072,52,Engineering,QA Engineer,69276,15,2,0,Yes,1,Female
+E0073,43,Engineering,Data Analyst,73303,12,3,0,No,5,Female
+E0074,28,HR,Recruiter,51041,4,3,0,No,1,Female
+E0075,35,Finance,Accountant,49320,9,1,0,No,1,Female
+E0076,54,Operations,Team Lead,117950,26,3,0,No,4,Female
+E0077,50,Sales,Sales Executive,102986,19,4,0,No,3,Female
+E0078,27,Engineering,QA Engineer,49155,2,4,0,No,1,Male
+E0079,38,Sales,Sales Executive,51947,6,4,0,No,5,Female
+E0080,39,Sales,Sales Executive,36945,2,2,0,Yes,1,Male
+E0081,59,HR,Recruiter,101741,27,2,0,No,3,Female
+E0082,46,Finance,Accountant,64342,9,1,0,No,4,Male
+E0083,58,Finance,Financial Analyst,76050,17,4,0,No,5,Female
+E0084,41,Finance,Accountant,57447,1,2,0,Yes,4,Male
+E0085,59,Operations,Team Lead,94383,11,4,0,No,5,Female
+E0086,35,Engineering,QA Engineer,70462,8,2,0,No,3,Female
+E0087,41,HR,HR Executive,73577,9,2,1,No,2,Male
+E0088,34,HR,Recruiter,51025,2,1,0,No,2,Female
+E0089,29,Operations,Operations Executive,41474,0,3,0,Yes,5,Female
+E0090,59,Engineering,QA Engineer,51338,5,1,1,Yes,3,Female
+E0091,22,HR,Recruiter,48519,0,2,0,No,5,Female
+E0092,26,HR,HR Executive,42611,1,2,0,No,4,Male
+E0093,56,Sales,Sales Manager,47800,3,4,0,No,3,Male
+E0094,27,Finance,Accountant,51118,5,2,0,Yes,4,Female
+E0095,45,Engineering,QA Engineer,61725,9,3,0,Yes,1,Male
+E0096,54,Operations,Team Lead,70839,11,3,0,Yes,5,Female
+E0097,37,HR,HR Executive,43273,1,4,0,Yes,3,Female
+E0098,26,Operations,Operations Executive,33107,1,4,0,Yes,4,Male
+E0099,28,HR,HR Executive,57400,4,2,0,Yes,1,Male
+E0100,54,Finance,Accountant,77534,17,4,0,No,2,Female
+E0101,31,Operations,Team Lead,47397,2,1,0,No,2,Female
+E0102,41,Operations,Operations Executive,53473,5,2,0,No,2,Male
+E0103,27,Sales,Sales Manager,59235,2,1,0,No,1,Female
+E0104,28,Finance,Financial Analyst,36842,2,3,1,Yes,2,Female
+E0105,26,Operations,Operations Executive,49978,0,4,0,No,5,Male
+E0106,37,Engineering,QA Engineer,65823,8,3,0,No,5,Male
+E0107,50,Finance,Financial Analyst,72066,10,2,0,No,3,Female
+E0108,23,HR,HR Executive,40244,1,2,0,No,4,Male
+E0109,52,Finance,Accountant,105579,24,1,0,No,4,Male
+E0110,22,Operations,Operations Executive,29717,0,2,0,Yes,2,Female
+E0111,52,HR,HR Executive,47255,3,4,0,No,4,Female
+E0112,46,HR,Recruiter,50826,7,3,0,No,3,Female
+E0113,24,Sales,Sales Manager,56770,1,3,0,Yes,2,Male
+E0114,59,Operations,Team Lead,120688,25,4,0,No,3,Male
+E0115,32,Engineering,QA Engineer,65276,10,4,0,Yes,4,Male
+E0116,49,Operations,Operations Executive,79833,10,2,0,No,3,Male
+E0117,44,HR,Recruiter,71777,11,2,0,No,3,Male
+E0118,48,Sales,Sales Executive,76305,11,2,0,Yes,1,Male
+E0119,26,Operations,Team Lead,64606,3,2,1,Yes,1,Male
+E0120,28,Operations,Team Lead,48104,5,4,0,No,2,Male
+E0121,55,Finance,Financial Analyst,59769,8,2,0,No,2,Female
+E0122,50,Finance,Accountant,60545,5,3,0,No,4,Female
+E0123,50,Engineering,Data Analyst,60158,7,1,0,No,2,Male
+E0124,38,Sales,Sales Executive,74966,11,3,0,No,3,Female
+E0125,35,Finance,Financial Analyst,64851,6,4,0,Yes,5,Female
+E0126,48,HR,Recruiter,76717,13,4,0,Yes,2,Male
+E0127,58,Engineering,QA Engineer,103599,27,4,0,No,5,Female
+E0128,30,Engineering,Data Analyst,79606,6,3,0,Yes,3,Male
+E0129,46,Engineering,QA Engineer,61265,7,2,0,No,3,Male
+E0130,46,Engineering,Software Engineer,104190,20,3,0,Yes,1,Female
+E0131,39,Sales,Sales Manager,99406,14,1,1,No,1,Female
+E0132,26,HR,HR Executive,30265,1,2,0,Yes,1,Male
+E0133,37,Sales,Sales Manager,68121,9,2,1,Yes,5,Female
+E0134,44,Operations,Team Lead,97357,18,2,1,No,5,Male
+E0135,49,HR,Recruiter,107679,23,1,0,No,3,Female
+E0136,33,HR,HR Executive,64423,8,1,0,No,5,Female
+E0137,26,Operations,Team Lead,54451,0,1,0,Yes,5,Female
+E0138,28,Engineering,Data Analyst,52585,2,2,0,No,4,Male
+E0139,47,Sales,Sales Manager,97449,21,4,0,Yes,3,Female
+E0140,49,HR,HR Executive,88830,22,1,0,Yes,5,Female
+E0141,56,Sales,Sales Executive,43949,2,2,1,Yes,3,Female
+E0142,30,Finance,Financial Analyst,35252,0,4,0,Yes,4,Female
+E0143,50,Operations,Operations Executive,100914,23,1,0,No,1,Male
+E0144,43,Finance,Accountant,64427,11,1,0,No,1,Female
+E0145,44,Engineering,Data Analyst,55335,5,1,0,No,3,Female
+E0146,33,Sales,Sales Manager,42386,4,3,0,No,2,Male
+E0147,50,Operations,Operations Executive,43742,2,1,0,No,1,Female
+E0148,48,Operations,Team Lead,120054,26,4,0,No,4,Male
+E0149,28,Finance,Financial Analyst,70857,6,4,0,Yes,5,Female
+E0150,39,Operations,Operations Executive,68309,11,2,0,No,4,Male
+E0151,36,Sales,Sales Manager,97416,12,2,0,Yes,1,Female
+E0152,36,Engineering,QA Engineer,59148,7,2,0,No,3,Female
+E0153,35,HR,HR Executive,61538,7,4,0,No,2,Female
+E0154,39,Operations,Operations Executive,60798,10,4,0,Yes,1,Male
+E0155,44,Sales,Sales Executive,97288,20,4,0,No,1,Female
+E0156,53,Finance,Financial Analyst,76090,14,2,0,Yes,1,Male
+E0157,39,Operations,Operations Executive,41461,3,1,1,Yes,2,Female
+E0158,25,Operations,Team Lead,56382,1,1,0,No,1,Male
+E0159,35,Finance,Financial Analyst,47084,5,3,0,Yes,2,Female
+E0160,37,Operations,Team Lead,56126,3,1,1,Yes,5,Female
+E0161,23,Finance,Accountant,21752,0,2,0,No,1,Female
+E0162,25,Engineering,QA Engineer,53499,3,1,0,Yes,5,Male
+E0163,24,Finance,Financial Analyst,36810,0,1,0,No,3,Male
+E0164,52,Operations,Team Lead,114743,29,3,0,No,3,Female
+E0165,52,Operations,Operations Executive,63467,11,2,1,Yes,1,Male
+E0166,59,Operations,Team Lead,69293,3,1,0,No,3,Male
+E0167,38,Operations,Team Lead,68812,7,2,0,No,5,Male
+E0168,51,HR,HR Executive,74106,9,4,0,No,3,Male
+E0169,35,HR,HR Executive,54544,7,4,0,No,2,Female
+E0170,33,Engineering,Data Analyst,53594,1,4,0,Yes,2,Male
+E0171,50,Finance,Accountant,95561,21,3,0,No,5,Female
+E0172,25,Operations,Team Lead,69033,2,3,0,No,5,Male
+E0173,57,HR,HR Executive,86410,17,3,0,No,1,Female
+E0174,25,Finance,Financial Analyst,52743,0,1,0,No,5,Female
+E0175,39,HR,Recruiter,44254,0,4,0,No,2,Female
+E0176,54,Operations,Team Lead,93127,16,3,0,No,1,Female
+E0177,30,Operations,Team Lead,68009,4,1,0,No,5,Male
+E0178,57,HR,Recruiter,86681,17,3,0,Yes,2,Female
+E0179,41,HR,Recruiter,63140,9,3,0,No,5,Female
+E0180,57,HR,Recruiter,67472,11,1,0,No,1,Female
+E0181,24,Finance,Financial Analyst,47089,0,3,0,Yes,5,Female
+E0182,41,Engineering,Software Engineer,76114,9,3,0,No,1,Female
+E0183,52,Finance,Financial Analyst,90859,18,3,0,No,3,Male
+E0184,38,Engineering,Software Engineer,53878,2,2,0,Yes,2,Female
+E0185,29,Sales,Sales Manager,61508,3,2,0,Yes,5,Female
+E0186,59,Engineering,QA Engineer,107676,26,2,1,No,3,Female
+E0187,29,HR,HR Executive,43108,4,2,0,Yes,5,Female
+E0188,42,Operations,Team Lead,64618,6,2,0,No,1,Male
+E0189,56,Sales,Sales Executive,56297,3,1,0,Yes,5,Male
+E0190,24,Sales,Sales Executive,43507,2,3,0,No,2,Male
+E0191,28,Sales,Sales Executive,65358,6,4,0,Yes,1,Female
+E0192,29,Engineering,QA Engineer,53211,0,1,0,No,4,Female
+E0193,45,Sales,Sales Executive,79553,20,3,0,No,1,Male
+E0194,36,Operations,Operations Executive,65421,8,1,0,No,5,Female
+E0195,39,Finance,Financial Analyst,61318,8,2,1,No,2,Male
+E0196,49,Engineering,Data Analyst,50228,2,3,0,No,3,Female
+E0197,25,Sales,Sales Executive,46160,0,4,0,No,2,Male
+E0198,36,Operations,Operations Executive,65380,7,4,1,Yes,5,Male
+E0199,35,Finance,Accountant,42775,2,1,0,No,1,Male
+E0200,31,Finance,Financial Analyst,54921,5,4,0,No,2,Male
+E0201,46,Engineering,Software Engineer,107948,21,1,1,Yes,2,Male
+E0202,37,Engineering,QA Engineer,68940,7,4,0,No,2,Male
+E0203,38,Engineering,Data Analyst,62411,3,1,0,No,4,Female
+E0204,52,Operations,Team Lead,71492,6,4,0,No,1,Male
+E0205,53,Operations,Team Lead,43081,3,3,0,No,3,Female
+E0206,32,HR,HR Executive,56774,10,3,0,No,3,Female
+E0207,49,HR,Recruiter,96548,16,3,0,Yes,4,Female
+E0208,22,HR,HR Executive,39241,0,2,1,No,5,Female
+E0209,53,Engineering,QA Engineer,93043,21,3,0,No,1,Male
+E0210,54,HR,Recruiter,117868,23,3,0,No,5,Female
+E0211,58,Operations,Team Lead,108737,21,2,0,No,1,Male
+E0212,49,Finance,Accountant,62956,13,2,1,No,2,Male
+E0213,29,HR,Recruiter,26856,2,3,0,No,3,Female
+E0214,26,HR,HR Executive,38484,0,4,0,Yes,2,Female
+E0215,42,Finance,Accountant,52769,3,4,0,No,4,Female
+E0216,35,Engineering,Data Analyst,73555,11,2,0,Yes,2,Female
+E0217,26,Operations,Operations Executive,40155,3,3,0,Yes,2,Female
+E0218,51,Engineering,QA Engineer,92608,17,3,0,No,2,Male
+E0219,31,Sales,Sales Executive,52773,3,2,0,No,4,Female
+E0220,31,Engineering,Software Engineer,83378,9,4,0,Yes,1,Female
+E0221,38,Operations,Team Lead,60623,11,2,0,Yes,1,Male
+E0222,57,Engineering,Data Analyst,65163,10,2,0,No,3,Male
+E0223,45,HR,HR Executive,66305,10,4,0,No,4,Female
+E0224,25,HR,Recruiter,27988,2,1,0,No,3,Female
+E0225,43,Finance,Financial Analyst,73117,16,3,0,Yes,1,Male
+E0226,52,HR,HR Executive,38828,2,4,0,No,1,Female
+E0227,33,Operations,Team Lead,51655,1,2,0,No,3,Male
+E0228,35,Operations,Operations Executive,80761,13,3,0,Yes,4,Male
+E0229,24,Operations,Operations Executive,41311,1,4,0,No,4,Male
+E0230,29,HR,Recruiter,62282,5,1,0,Yes,4,Female
+E0231,27,Sales,Sales Executive,34279,1,3,0,Yes,2,Female
+E0232,58,Sales,Sales Manager,98167,16,2,0,No,4,Male
+E0233,51,Finance,Accountant,88684,18,4,0,No,4,Female
+E0234,22,Finance,Accountant,51259,0,2,1,Yes,5,Female
+E0235,56,Engineering,QA Engineer,85952,15,4,0,No,1,Male
+E0236,27,Finance,Financial Analyst,55685,2,1,0,No,1,Male
+E0237,50,HR,HR Executive,102835,24,3,0,No,4,Male
+E0238,46,Finance,Financial Analyst,70147,10,1,0,No,2,Male
+E0239,58,Operations,Operations Executive,58581,2,1,0,Yes,2,Male
+E0240,31,Finance,Accountant,48957,2,1,0,No,5,Female
+E0241,44,Finance,Accountant,57217,6,2,0,No,1,Male
+E0242,57,Finance,Financial Analyst,41607,6,3,0,Yes,2,Female
+E0243,51,Finance,Financial Analyst,98257,19,1,0,No,2,Female
+E0244,31,Sales,Sales Executive,77114,8,3,0,No,1,Female
+E0245,25,Sales,Sales Executive,48513,2,3,0,No,1,Female
+E0246,26,Operations,Operations Executive,58564,3,1,0,No,5,Male
+E0247,23,Sales,Sales Executive,22873,1,2,0,Yes,1,Female
+E0248,47,Finance,Financial Analyst,86326,13,4,0,No,2,Female
+E0249,52,HR,HR Executive,65027,7,2,0,No,4,Female
+E0250,34,Engineering,Software Engineer,52162,10,1,0,No,4,Female

@@ -1,0 +1,301 @@
+date,store,product_category,product,units_sold,unit_price,revenue,region,payment_method
+2025-03-04,Lakeview,Electronics,Headphones,16,3981.8,63708.8,East,UPI
+2025-01-23,Riverside,Groceries,Rice 5kg,11,778.81,8566.91,West,NetBanking
+2025-01-24,Downtown,Home & Kitchen,Mixer Grinder,5,2909.52,14547.6,North,UPI
+2025-02-20,Riverside,Groceries,Rice 5kg,3,878.28,2634.84,West,NetBanking
+2025-05-31,Station Road,Home & Kitchen,Dinner Set,18,3139.1,56503.8,South,Cash
+2025-03-29,Station Road,Electronics,Bluetooth Speaker,19,1075.51,20434.69,South,Cash
+2025-01-27,Lakeview,Groceries,Cooking Oil 1L,13,431.83,5613.79,East,UPI
+2025-03-30,Lakeview,Home & Kitchen,Mixer Grinder,9,3735.35,33618.15,East,NetBanking
+2025-05-18,Station Road,Clothing,T-Shirt,10,1715.5,17155.0,South,UPI
+2025-03-17,Riverside,Home & Kitchen,Mixer Grinder,20,1995.29,39905.8,West,NetBanking
+2025-01-12,Downtown,Clothing,Jeans,3,798.93,2396.79,North,UPI
+2025-01-26,Mall Road,Clothing,T-Shirt,14,439.4,6151.6,North,Card
+2025-02-11,Lakeview,Clothing,Kurta,7,2119.79,14838.53,East,Cash
+2025-06-29,Lakeview,Clothing,Jeans,16,1966.79,31468.64,East,UPI
+2025-04-29,Mall Road,Groceries,Cooking Oil 1L,2,350.35,700.7,North,Card
+2025-01-15,Lakeview,Clothing,Jeans,24,2263.87,54332.88,East,UPI
+2025-03-10,Station Road,Electronics,Smart Watch,19,4001.73,76032.87,South,UPI
+2025-06-17,Mall Road,Groceries,Tea 500g,5,445.71,2228.55,North,Card
+2025-03-09,Mall Road,Home & Kitchen,Bedsheet,14,556.69,7793.66,North,UPI
+2025-04-20,Riverside,Groceries,Tea 500g,4,629.59,2518.36,West,NetBanking
+2025-02-05,Mall Road,Home & Kitchen,Pressure Cooker,9,3080.14,27721.26,North,NetBanking
+2025-01-29,Downtown,Home & Kitchen,Mixer Grinder,24,1571.97,37727.28,North,UPI
+2025-01-17,Riverside,Groceries,Sugar 1kg,2,363.89,727.78,West,Card
+2025-03-06,Riverside,Home & Kitchen,Bedsheet,12,1081.1,12973.2,West,NetBanking
+2025-03-10,Riverside,Electronics,Headphones,17,1083.65,18422.05,West,Cash
+2025-02-10,Station Road,Electronics,Smart Watch,12,1520.09,18241.08,South,Card
+2025-02-15,Riverside,Electronics,Smart Watch,23,3513.16,80802.68,West,NetBanking
+2025-06-05,Riverside,Electronics,Smart Watch,11,4246.05,46706.55,West,UPI
+2025-05-19,Mall Road,Groceries,Tea 500g,3,644.23,1932.69,North,NetBanking
+2025-01-05,Station Road,Electronics,Smart Watch,8,4244.17,33953.36,South,UPI
+2025-01-15,Mall Road,Clothing,Jacket,21,2069.48,43459.08,North,UPI
+2025-01-18,Station Road,Electronics,Headphones,10,1796.48,17964.8,South,NetBanking
+2025-05-21,Station Road,Groceries,Cooking Oil 1L,16,629.12,10065.92,South,UPI
+2025-05-19,Mall Road,Clothing,Kurta,4,738.8,2955.2,North,UPI
+2025-04-23,Lakeview,Clothing,Kurta,20,315.2,6304.0,East,NetBanking
+2025-02-27,Mall Road,Home & Kitchen,Mixer Grinder,19,2792.46,53056.74,North,UPI
+2025-05-22,Riverside,Clothing,T-Shirt,7,1850.36,12952.52,West,UPI
+2025-06-11,Downtown,Groceries,Rice 5kg,19,439.08,8342.52,North,UPI
+2025-03-26,Downtown,Groceries,Rice 5kg,1,532.43,532.43,North,UPI
+2025-02-24,Station Road,Groceries,Tea 500g,4,146.35,585.4,South,NetBanking
+2025-05-02,Mall Road,Groceries,Sugar 1kg,16,617.14,9874.24,North,Card
+2025-06-18,Downtown,Groceries,Rice 5kg,12,529.45,6353.4,North,Card
+2025-04-30,Station Road,Clothing,Kurta,14,1982.0,27748.0,South,UPI
+2025-03-28,Station Road,Electronics,Headphones,16,2990.11,47841.76,South,UPI
+2025-05-18,Mall Road,Groceries,Cooking Oil 1L,20,524.33,10486.6,North,Card
+2025-03-13,Mall Road,Groceries,Sugar 1kg,8,75.2,601.6,North,Card
+2025-05-21,Station Road,Groceries,Rice 5kg,24,420.21,10085.04,South,UPI
+2025-03-02,Downtown,Electronics,Headphones,6,2337.38,14024.28,North,UPI
+2025-02-24,Station Road,Home & Kitchen,Bedsheet,1,3471.25,3471.25,South,Card
+2025-01-01,Station Road,Electronics,Bluetooth Speaker,6,761.36,4568.16,South,Card
+2025-04-19,Lakeview,Clothing,Kurta,23,918.04,21114.92,East,NetBanking
+2025-03-17,Mall Road,Home & Kitchen,Dinner Set,8,2781.9,22255.2,North,UPI
+2025-01-15,Lakeview,Electronics,Headphones,13,3005.64,39073.32,East,UPI
+2025-05-11,Downtown,Home & Kitchen,Dinner Set,19,2790.53,53020.07,North,UPI
+2025-01-18,Riverside,Groceries,Rice 5kg,11,394.43,4338.73,West,UPI
+2025-03-05,Riverside,Home & Kitchen,Mixer Grinder,20,1000.1,20002.0,West,NetBanking
+2025-06-18,Station Road,Electronics,Headphones,3,601.2,1803.6,South,NetBanking
+2025-06-21,Mall Road,Clothing,Jacket,3,1888.19,5664.57,North,Cash
+2025-02-03,Station Road,Groceries,Tea 500g,18,441.6,7948.8,South,Cash
+2025-01-03,Downtown,Home & Kitchen,Pressure Cooker,4,2202.76,8811.04,North,Card
+2025-02-24,Riverside,Electronics,Headphones,12,1184.4,14212.8,West,NetBanking
+2025-01-18,Lakeview,Clothing,Jeans,17,1280.54,21769.18,East,UPI
+2025-04-23,Mall Road,Clothing,Jacket,6,1137.25,6823.5,North,NetBanking
+2025-03-18,Riverside,Clothing,T-Shirt,8,1685.62,13484.96,West,UPI
+2025-01-28,Downtown,Groceries,Tea 500g,24,356.54,8556.96,North,NetBanking
+2025-06-04,Lakeview,Groceries,Tea 500g,3,149.31,447.93,East,UPI
+2025-05-10,Lakeview,Clothing,Jeans,9,2415.17,21736.53,East,Card
+2025-06-12,Downtown,Clothing,T-Shirt,22,1838.36,40443.92,North,Card
+2025-03-27,Downtown,Clothing,T-Shirt,19,883.91,16794.29,North,UPI
+2025-05-22,Station Road,Clothing,Jeans,24,2012.25,48294.0,South,Card
+2025-06-26,Downtown,Electronics,Headphones,19,3725.01,70775.19,North,UPI
+2025-05-22,Riverside,Electronics,Smart Watch,11,1724.09,18964.99,West,UPI
+2025-03-20,Downtown,Home & Kitchen,Dinner Set,11,746.01,8206.11,North,Cash
+2025-06-24,Mall Road,Electronics,Smart Watch,22,2549.99,56099.78,North,UPI
+2025-04-15,Riverside,Electronics,Smart Watch,18,1409.64,25373.52,West,NetBanking
+2025-02-15,Mall Road,Groceries,Cooking Oil 1L,8,541.34,4330.72,North,Card
+2025-04-16,Lakeview,Electronics,Bluetooth Speaker,12,1294.48,15533.76,East,UPI
+2025-04-08,Downtown,Clothing,Jeans,21,1967.74,41322.54,North,UPI
+2025-04-28,Mall Road,Home & Kitchen,Dinner Set,16,2989.07,47825.12,North,Cash
+2025-01-07,Mall Road,Clothing,Jeans,11,1679.08,18469.88,North,UPI
+2025-01-18,Lakeview,Home & Kitchen,Pressure Cooker,3,2501.75,7505.25,East,Cash
+2025-03-26,Riverside,Clothing,Kurta,16,484.78,7756.48,West,UPI
+2025-05-29,Mall Road,Electronics,Smart Watch,19,2370.13,45032.47,North,Cash
+2025-04-22,Riverside,Electronics,Headphones,1,2721.96,2721.96,West,Cash
+2025-05-11,Riverside,Clothing,Kurta,16,1024.69,16395.04,West,UPI
+2025-01-12,Lakeview,Home & Kitchen,Dinner Set,4,771.25,3085.0,East,Card
+2025-04-21,Lakeview,Electronics,Bluetooth Speaker,20,3143.4,62868.0,East,UPI
+2025-03-18,Downtown,Clothing,Jacket,5,2334.26,11671.3,North,NetBanking
+2025-04-14,Lakeview,Clothing,Kurta,11,1577.33,17350.63,East,Cash
+2025-06-20,Station Road,Groceries,Cooking Oil 1L,9,551.28,4961.52,South,Card
+2025-05-21,Station Road,Groceries,Tea 500g,4,68.38,273.52,South,UPI
+2025-04-21,Mall Road,Clothing,Jacket,24,1360.07,32641.68,North,NetBanking
+2025-04-24,Station Road,Clothing,Kurta,2,2021.02,4042.04,South,UPI
+2025-03-14,Downtown,Home & Kitchen,Dinner Set,2,2150.97,4301.94,North,NetBanking
+2025-06-22,Mall Road,Clothing,T-Shirt,11,1378.56,15164.16,North,Cash
+2025-01-07,Mall Road,Groceries,Cooking Oil 1L,23,534.97,12304.31,North,UPI
+2025-01-19,Riverside,Groceries,Sugar 1kg,20,451.47,9029.4,West,Card
+2025-05-07,Station Road,Home & Kitchen,Dinner Set,7,1592.65,11148.55,South,Card
+2025-01-28,Downtown,Groceries,Cooking Oil 1L,21,491.57,10322.97,North,Card
+2025-04-29,Riverside,Groceries,Cooking Oil 1L,11,67.37,741.07,West,UPI
+2025-02-04,Station Road,Groceries,Rice 5kg,1,751.35,751.35,South,Card
+2025-05-10,Riverside,Clothing,Kurta,22,607.55,13366.1,West,Card
+2025-04-26,Station Road,Home & Kitchen,Dinner Set,8,2393.53,19148.24,South,Cash
+2025-05-05,Riverside,Groceries,Tea 500g,3,620.4,1861.2,West,UPI
+2025-03-15,Downtown,Clothing,Kurta,6,917.71,5506.26,North,UPI
+2025-05-19,Lakeview,Clothing,Jacket,16,1898.39,30374.24,East,UPI
+2025-04-09,Mall Road,Groceries,Cooking Oil 1L,8,702.35,5618.8,North,UPI
+2025-04-15,Station Road,Groceries,Rice 5kg,3,827.61,2482.83,South,Cash
+2025-02-22,Downtown,Home & Kitchen,Bedsheet,6,1227.77,7366.62,North,Card
+2025-04-08,Riverside,Home & Kitchen,Mixer Grinder,1,2396.47,2396.47,West,Card
+2025-04-10,Lakeview,Electronics,Smart Watch,8,2168.15,17345.2,East,Card
+2025-03-11,Mall Road,Groceries,Sugar 1kg,20,736.01,14720.2,North,Card
+2025-03-28,Station Road,Home & Kitchen,Mixer Grinder,5,1540.7,7703.5,South,Card
+2025-06-09,Mall Road,Groceries,Sugar 1kg,23,296.28,6814.44,North,NetBanking
+2025-05-25,Riverside,Electronics,Power Bank,22,2816.76,61968.72,West,UPI
+2025-04-29,Mall Road,Electronics,Power Bank,7,4711.2,32978.4,North,UPI
+2025-03-25,Station Road,Electronics,Smart Watch,13,1239.74,16116.62,South,UPI
+2025-04-08,Lakeview,Home & Kitchen,Pressure Cooker,2,1965.35,3930.7,East,Cash
+2025-05-01,Downtown,Home & Kitchen,Pressure Cooker,4,3971.55,15886.2,North,UPI
+2025-06-16,Mall Road,Electronics,Smart Watch,22,3867.74,85090.28,North,UPI
+2025-02-21,Mall Road,Electronics,Headphones,6,4507.57,27045.42,North,UPI
+2025-05-02,Mall Road,Groceries,Cooking Oil 1L,22,490.03,10780.66,North,UPI
+2025-04-05,Lakeview,Groceries,Sugar 1kg,1,317.54,317.54,East,UPI
+2025-01-28,Lakeview,Electronics,Bluetooth Speaker,19,3476.48,66053.12,East,NetBanking
+2025-06-23,Riverside,Electronics,Smart Watch,22,2180.46,47970.12,West,Card
+2025-06-01,Downtown,Home & Kitchen,Dinner Set,3,3087.44,9262.32,North,UPI
+2025-01-31,Riverside,Electronics,Smart Watch,1,1680.07,1680.07,West,NetBanking
+2025-04-20,Riverside,Electronics,Smart Watch,23,1583.37,36417.51,West,Cash
+2025-04-18,Downtown,Electronics,Smart Watch,2,1051.41,2102.82,North,Card
+2025-06-12,Lakeview,Electronics,Power Bank,20,1188.78,23775.6,East,Card
+2025-05-14,Mall Road,Groceries,Sugar 1kg,9,201.38,1812.42,North,Cash
+2025-06-01,Station Road,Home & Kitchen,Bedsheet,15,3547.42,53211.3,South,Cash
+2025-03-13,Downtown,Clothing,Jeans,7,731.16,5118.12,North,Card
+2025-06-06,Riverside,Groceries,Sugar 1kg,8,709.79,5678.32,West,Card
+2025-03-25,Station Road,Clothing,T-Shirt,12,2437.02,29244.24,South,UPI
+2025-03-08,Lakeview,Home & Kitchen,Dinner Set,13,917.03,11921.39,East,Cash
+2025-01-03,Riverside,Clothing,Jacket,5,329.66,1648.3,West,NetBanking
+2025-04-15,Mall Road,Groceries,Rice 5kg,6,161.05,966.3,North,Card
+2025-04-25,Station Road,Groceries,Sugar 1kg,24,625.01,15000.24,South,UPI
+2025-04-14,Mall Road,Electronics,Smart Watch,3,2777.48,8332.44,North,UPI
+2025-05-22,Station Road,Clothing,Jacket,19,1826.38,34701.22,South,NetBanking
+2025-03-26,Riverside,Clothing,Kurta,14,738.51,10339.14,West,Cash
+2025-03-06,Lakeview,Home & Kitchen,Pressure Cooker,1,3293.85,3293.85,East,UPI
+2025-01-31,Lakeview,Electronics,Bluetooth Speaker,18,3824.43,68839.74,East,NetBanking
+2025-05-04,Mall Road,Groceries,Cooking Oil 1L,11,160.4,1764.4,North,Cash
+2025-03-17,Mall Road,Clothing,T-Shirt,3,2339.64,7018.92,North,UPI
+2025-01-04,Lakeview,Clothing,Jeans,24,1173.67,28168.08,East,NetBanking
+2025-01-14,Downtown,Groceries,Tea 500g,8,464.3,3714.4,North,NetBanking
+2025-01-27,Station Road,Clothing,Jeans,8,1757.3,14058.4,South,UPI
+2025-04-23,Station Road,Clothing,Kurta,23,929.18,21371.14,South,Cash
+2025-05-03,Lakeview,Groceries,Rice 5kg,12,835.09,10021.08,East,UPI
+2025-01-19,Station Road,Electronics,Power Bank,1,2997.39,2997.39,South,NetBanking
+2025-05-25,Mall Road,Electronics,Bluetooth Speaker,21,3351.89,70389.69,North,Cash
+2025-05-23,Downtown,Electronics,Bluetooth Speaker,3,1130.53,3391.59,North,Card
+2025-04-24,Station Road,Groceries,Sugar 1kg,1,405.25,405.25,South,Cash
+2025-06-08,Riverside,Home & Kitchen,Pressure Cooker,24,2544.75,61074.0,West,UPI
+2025-03-09,Mall Road,Electronics,Bluetooth Speaker,18,4697.6,84556.8,North,UPI
+2025-05-22,Mall Road,Groceries,Cooking Oil 1L,20,446.27,8925.4,North,UPI
+2025-04-26,Station Road,Groceries,Rice 5kg,21,716.05,15037.05,South,NetBanking
+2025-03-01,Downtown,Home & Kitchen,Pressure Cooker,1,791.92,791.92,North,Cash
+2025-06-25,Downtown,Clothing,Kurta,7,2123.74,14866.18,North,UPI
+2025-01-30,Station Road,Clothing,Jeans,20,810.81,16216.2,South,NetBanking
+2025-02-06,Lakeview,Groceries,Cooking Oil 1L,19,500.15,9502.85,East,UPI
+2025-06-02,Lakeview,Electronics,Bluetooth Speaker,15,4403.83,66057.45,East,NetBanking
+2025-04-30,Downtown,Clothing,Kurta,7,1625.84,11380.88,North,Cash
+2025-05-19,Riverside,Home & Kitchen,Pressure Cooker,10,1746.06,17460.6,West,Card
+2025-01-11,Riverside,Home & Kitchen,Mixer Grinder,3,1932.18,5796.54,West,Card
+2025-01-24,Downtown,Clothing,Jacket,16,2207.48,35319.68,North,UPI
+2025-01-11,Riverside,Electronics,Smart Watch,13,2541.54,33040.02,West,UPI
+2025-02-16,Lakeview,Home & Kitchen,Bedsheet,6,1250.98,7505.88,East,NetBanking
+2025-05-01,Downtown,Home & Kitchen,Bedsheet,21,3084.65,64777.65,North,Cash
+2025-06-21,Lakeview,Home & Kitchen,Pressure Cooker,20,778.0,15560.0,East,UPI
+2025-06-27,Station Road,Groceries,Tea 500g,12,105.58,1266.96,South,Card
+2025-01-10,Riverside,Clothing,Kurta,15,620.58,9308.7,West,Card
+2025-03-24,Lakeview,Electronics,Smart Watch,8,4209.99,33679.92,East,UPI
+2025-04-29,Riverside,Home & Kitchen,Mixer Grinder,8,916.94,7335.52,West,Card
+2025-04-03,Riverside,Electronics,Bluetooth Speaker,15,4643.37,69650.55,West,NetBanking
+2025-02-22,Downtown,Home & Kitchen,Bedsheet,4,1423.99,5695.96,North,Cash
+2025-06-28,Station Road,Groceries,Tea 500g,11,179.57,1975.27,South,Card
+2025-03-03,Riverside,Electronics,Headphones,3,594.17,1782.51,West,UPI
+2025-04-15,Riverside,Clothing,T-Shirt,5,420.87,2104.35,West,UPI
+2025-01-31,Station Road,Groceries,Rice 5kg,5,94.37,471.85,South,UPI
+2025-03-11,Riverside,Home & Kitchen,Pressure Cooker,13,2527.12,32852.56,West,Card
+2025-04-27,Mall Road,Home & Kitchen,Bedsheet,17,1816.07,30873.19,North,NetBanking
+2025-06-03,Mall Road,Groceries,Sugar 1kg,24,319.29,7662.96,North,NetBanking
+2025-04-17,Lakeview,Groceries,Rice 5kg,13,792.75,10305.75,East,Cash
+2025-03-18,Lakeview,Clothing,T-Shirt,13,2171.49,28229.37,East,NetBanking
+2025-05-18,Station Road,Home & Kitchen,Dinner Set,2,1052.39,2104.78,South,Card
+2025-05-20,Riverside,Clothing,Jacket,6,819.84,4919.04,West,Card
+2025-06-28,Mall Road,Home & Kitchen,Pressure Cooker,6,2455.44,14732.64,North,UPI
+2025-01-12,Station Road,Home & Kitchen,Dinner Set,7,1897.54,13282.78,South,Cash
+2025-06-19,Station Road,Home & Kitchen,Bedsheet,2,1744.01,3488.02,South,UPI
+2025-05-09,Mall Road,Home & Kitchen,Mixer Grinder,22,2284.51,50259.22,North,NetBanking
+2025-01-26,Station Road,Clothing,T-Shirt,3,2132.61,6397.83,South,NetBanking
+2025-04-15,Mall Road,Home & Kitchen,Mixer Grinder,10,586.06,5860.6,North,UPI
+2025-03-28,Lakeview,Electronics,Power Bank,23,945.01,21735.23,East,NetBanking
+2025-06-22,Lakeview,Home & Kitchen,Mixer Grinder,20,3435.87,68717.4,East,NetBanking
+2025-05-19,Station Road,Home & Kitchen,Pressure Cooker,22,3925.45,86359.9,South,UPI
+2025-02-28,Lakeview,Electronics,Bluetooth Speaker,14,4108.12,57513.68,East,UPI
+2025-04-24,Downtown,Home & Kitchen,Mixer Grinder,19,2711.94,51526.86,North,UPI
+2025-03-25,Downtown,Clothing,T-Shirt,18,2012.79,36230.22,North,UPI
+2025-04-21,Lakeview,Clothing,Jacket,4,1478.35,5913.4,East,UPI
+2025-06-24,Riverside,Groceries,Sugar 1kg,24,486.09,11666.16,West,UPI
+2025-06-06,Downtown,Groceries,Cooking Oil 1L,21,442.38,9289.98,North,Card
+2025-02-06,Riverside,Groceries,Sugar 1kg,17,376.33,6397.61,West,UPI
+2025-03-07,Station Road,Home & Kitchen,Pressure Cooker,16,1358.27,21732.32,South,UPI
+2025-02-10,Riverside,Home & Kitchen,Pressure Cooker,11,902.17,9923.87,West,UPI
+2025-03-18,Riverside,Home & Kitchen,Pressure Cooker,12,1899.8,22797.6,West,Card
+2025-02-20,Lakeview,Clothing,Kurta,9,810.65,7295.85,East,Card
+2025-04-08,Mall Road,Home & Kitchen,Mixer Grinder,9,1718.01,15462.09,North,NetBanking
+2025-01-06,Lakeview,Clothing,Jacket,11,1019.49,11214.39,East,Card
+2025-06-25,Riverside,Clothing,T-Shirt,10,1807.64,18076.4,West,UPI
+2025-06-05,Mall Road,Home & Kitchen,Pressure Cooker,20,1467.76,29355.2,North,Cash
+2025-03-06,Riverside,Groceries,Cooking Oil 1L,23,827.9,19041.7,West,UPI
+2025-04-23,Lakeview,Electronics,Headphones,19,2663.1,50598.9,East,UPI
+2025-03-17,Downtown,Clothing,Jeans,8,1476.96,11815.68,North,Cash
+2025-02-03,Mall Road,Home & Kitchen,Dinner Set,12,3453.82,41445.84,North,NetBanking
+2025-03-07,Mall Road,Clothing,Jacket,16,2068.66,33098.56,North,Card
+2025-04-30,Downtown,Clothing,Jacket,19,1470.99,27948.81,North,UPI
+2025-05-23,Station Road,Groceries,Cooking Oil 1L,16,293.93,4702.88,South,Cash
+2025-03-09,Downtown,Electronics,Power Bank,1,3806.02,3806.02,North,NetBanking
+2025-06-22,Lakeview,Electronics,Power Bank,5,3625.59,18127.95,East,Cash
+2025-06-22,Downtown,Home & Kitchen,Pressure Cooker,23,3497.59,80444.57,North,UPI
+2025-05-24,Riverside,Home & Kitchen,Mixer Grinder,4,2610.77,10443.08,West,Cash
+2025-06-29,Station Road,Groceries,Rice 5kg,15,129.83,1947.45,South,Cash
+2025-01-12,Mall Road,Home & Kitchen,Mixer Grinder,18,703.18,12657.24,North,UPI
+2025-01-25,Downtown,Clothing,Kurta,18,2358.07,42445.26,North,UPI
+2025-04-05,Station Road,Groceries,Sugar 1kg,4,864.05,3456.2,South,NetBanking
+2025-06-17,Station Road,Home & Kitchen,Dinner Set,10,3282.18,32821.8,South,UPI
+2025-01-09,Lakeview,Home & Kitchen,Bedsheet,15,3216.45,48246.75,East,Cash
+2025-03-02,Station Road,Groceries,Sugar 1kg,23,724.85,16671.55,South,Cash
+2025-06-15,Riverside,Electronics,Smart Watch,23,1639.23,37702.29,West,Cash
+2025-02-18,Lakeview,Electronics,Power Bank,2,3154.34,6308.68,East,UPI
+2025-06-14,Mall Road,Home & Kitchen,Mixer Grinder,3,2617.2,7851.6,North,NetBanking
+2025-03-04,Lakeview,Electronics,Headphones,4,1269.81,5079.24,East,UPI
+2025-02-23,Riverside,Groceries,Rice 5kg,14,535.57,7497.98,West,NetBanking
+2025-02-07,Lakeview,Groceries,Cooking Oil 1L,17,445.09,7566.53,East,NetBanking
+2025-02-03,Mall Road,Electronics,Smart Watch,13,3936.66,51176.58,North,NetBanking
+2025-06-19,Downtown,Clothing,Jeans,13,2057.34,26745.42,North,UPI
+2025-03-02,Lakeview,Groceries,Rice 5kg,12,558.65,6703.8,East,NetBanking
+2025-03-09,Mall Road,Clothing,T-Shirt,21,2347.72,49302.12,North,UPI
+2025-01-30,Riverside,Groceries,Sugar 1kg,3,148.54,445.62,West,UPI
+2025-05-12,Lakeview,Home & Kitchen,Bedsheet,12,714.75,8577.0,East,NetBanking
+2025-02-26,Riverside,Electronics,Power Bank,16,2382.74,38123.84,West,NetBanking
+2025-06-14,Station Road,Electronics,Smart Watch,5,3983.45,19917.25,South,UPI
+2025-04-20,Station Road,Electronics,Power Bank,17,2000.37,34006.29,South,UPI
+2025-01-21,Downtown,Home & Kitchen,Bedsheet,20,3633.12,72662.4,North,Cash
+2025-03-12,Mall Road,Groceries,Rice 5kg,19,278.95,5300.05,North,NetBanking
+2025-05-16,Riverside,Clothing,Kurta,13,1100.22,14302.86,West,Cash
+2025-06-29,Downtown,Home & Kitchen,Bedsheet,8,966.4,7731.2,North,UPI
+2025-02-28,Station Road,Groceries,Sugar 1kg,3,174.62,523.86,South,Card
+2025-04-17,Station Road,Clothing,Kurta,23,1262.39,29034.97,South,UPI
+2025-06-20,Lakeview,Clothing,Kurta,4,1142.3,4569.2,East,Cash
+2025-01-18,Station Road,Clothing,Jeans,18,1515.58,27280.44,South,UPI
+2025-01-25,Station Road,Electronics,Headphones,9,4711.63,42404.67,South,Cash
+2025-05-24,Riverside,Groceries,Rice 5kg,19,456.46,8672.74,West,NetBanking
+2025-04-01,Station Road,Clothing,T-Shirt,16,1126.99,18031.84,South,Card
+2025-03-21,Riverside,Electronics,Smart Watch,24,3728.92,89494.08,West,Cash
+2025-06-18,Mall Road,Electronics,Bluetooth Speaker,11,4779.38,52573.18,North,Card
+2025-05-23,Lakeview,Groceries,Rice 5kg,3,771.95,2315.85,East,Cash
+2025-02-27,Riverside,Electronics,Smart Watch,3,3365.83,10097.49,West,Card
+2025-02-16,Downtown,Electronics,Smart Watch,3,3146.16,9438.48,North,Cash
+2025-01-02,Lakeview,Clothing,Jacket,14,1808.41,25317.74,East,UPI
+2025-02-06,Downtown,Groceries,Sugar 1kg,1,435.17,435.17,North,UPI
+2025-04-18,Station Road,Electronics,Bluetooth Speaker,11,4213.3,46346.3,South,Card
+2025-03-21,Lakeview,Clothing,Jeans,8,1307.81,10462.48,East,Cash
+2025-02-10,Mall Road,Electronics,Headphones,1,2489.41,2489.41,North,NetBanking
+2025-04-24,Lakeview,Electronics,Headphones,8,4631.99,37055.92,East,Card
+2025-03-11,Station Road,Home & Kitchen,Bedsheet,14,3211.66,44963.24,South,UPI
+2025-01-29,Station Road,Electronics,Smart Watch,3,4985.66,14956.98,South,Cash
+2025-02-26,Downtown,Home & Kitchen,Pressure Cooker,17,3564.12,60590.04,North,Card
+2025-03-19,Mall Road,Electronics,Headphones,7,4265.03,29855.21,North,UPI
+2025-03-25,Lakeview,Groceries,Tea 500g,16,139.46,2231.36,East,UPI
+2025-02-14,Station Road,Electronics,Power Bank,24,3494.58,83869.92,South,UPI
+2025-05-24,Riverside,Home & Kitchen,Dinner Set,15,2739.45,41091.75,West,Cash
+2025-04-22,Downtown,Electronics,Power Bank,3,4535.65,13606.95,North,UPI
+2025-05-28,Lakeview,Home & Kitchen,Mixer Grinder,6,503.4,3020.4,East,Card
+2025-01-30,Lakeview,Home & Kitchen,Bedsheet,6,913.88,5483.28,East,Card
+2025-06-08,Mall Road,Electronics,Smart Watch,20,3994.46,79889.2,North,Card
+2025-01-28,Station Road,Clothing,T-Shirt,5,2302.4,11512.0,South,UPI
+2025-01-21,Riverside,Home & Kitchen,Bedsheet,22,2761.57,60754.54,West,Card
+2025-03-27,Mall Road,Clothing,Jacket,1,310.95,310.95,North,UPI
+2025-05-11,Riverside,Electronics,Headphones,20,731.46,14629.2,West,UPI
+2025-03-02,Mall Road,Clothing,Jacket,15,2062.26,30933.9,North,UPI
+2025-02-14,Mall Road,Groceries,Tea 500g,7,251.77,1762.39,North,NetBanking
+2025-06-10,Mall Road,Groceries,Rice 5kg,21,97.65,2050.65,North,Card
+2025-06-14,Riverside,Home & Kitchen,Bedsheet,24,3282.47,78779.28,West,NetBanking
+2025-04-23,Mall Road,Clothing,Jacket,23,1997.64,45945.72,North,UPI
+2025-03-12,Lakeview,Home & Kitchen,Bedsheet,20,2912.23,58244.6,East,NetBanking
+2025-01-19,Riverside,Electronics,Smart Watch,21,679.68,14273.28,West,Cash
+2025-01-15,Downtown,Home & Kitchen,Bedsheet,3,1125.42,3376.26,North,Cash
+2025-06-07,Downtown,Clothing,T-Shirt,3,1408.97,4226.91,North,NetBanking
+2025-05-22,Riverside,Home & Kitchen,Bedsheet,14,3081.68,43143.52,West,UPI
+2025-06-04,Lakeview,Home & Kitchen,Dinner Set,16,3463.07,55409.12,East,Card
+2025-01-27,Station Road,Groceries,Rice 5kg,20,180.93,3618.6,South,Cash
+2025-03-05,Downtown,Electronics,Bluetooth Speaker,18,1367.69,24618.42,North,Card
+2025-04-06,Lakeview,Home & Kitchen,Dinner Set,3,1373.73,4121.19,East,Cash
+2025-06-23,Lakeview,Home & Kitchen,Bedsheet,18,3927.74,70699.32,East,NetBanking
+2025-03-26,Downtown,Electronics,Smart Watch,13,3250.95,42262.35,North,UPI
+2025-06-18,Lakeview,Home & Kitchen,Pressure Cooker,2,2617.71,5235.42,East,NetBanking
