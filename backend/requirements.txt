@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pandas
+numpy
+scipy
+scikit-learn
+duckdb
+python-multipart
+openpyxl
+joblib
+pydantic
+reportlab
+pytest
+httpx
